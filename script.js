@@ -238,6 +238,7 @@ function renderInterfaceText() {
   setTextContent("publicationsTitle", ui.sections.publications);
   setTextContent("awardsTitle", ui.sections.awards);
   setTextContent("internshipsTitle", ui.sections.internships);
+  setTextContent("academicServicesTitle", ui.sections.academicServices);
   setTextContent("equalContributionNote", ui.notes.equalContribution);
   setTextContent("correspondingAuthorNote", ui.notes.correspondingAuthor);
 }
@@ -411,6 +412,31 @@ function renderEntrySection(listId, items, sectionKey, emptyMessage) {
   });
 }
 
+function renderAcademicServices() {
+  const list = document.getElementById("academicServicesList");
+  list.replaceChildren();
+
+  if (!siteData.academicServices.length) {
+    list.appendChild(
+      createElement("div", "empty-note", getMessages().ui.empty.academicServices)
+    );
+    return;
+  }
+
+  siteData.academicServices.forEach((item, index) => {
+    const localizedItem = getLocalizedItem("academicServices", index, item);
+    const row = createElement("div", "entry-item service-item");
+    const title = createElement("dt", "entry-date", localizedItem.title);
+    const venues = createElement(
+      "dd",
+      "entry-description service-venues",
+      item.venues.join(", ")
+    );
+    row.append(title, venues);
+    list.appendChild(row);
+  });
+}
+
 function syncActiveNavOnScroll() {
   if (navObserver) {
     navObserver.disconnect();
@@ -464,6 +490,7 @@ function renderPage() {
     "internships",
     ui.empty.internships
   );
+  renderAcademicServices();
   syncActiveNavOnScroll();
 }
 

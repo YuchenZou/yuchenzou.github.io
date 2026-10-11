@@ -457,6 +457,14 @@ img {
   grid-template-columns: 124px 76px 1fr;
 }
 
+.service-item {
+  grid-template-columns: 150px 1fr;
+}
+
+.service-venues {
+  margin: 0;
+}
+
 .entry-date {
   color: #72685e;
   font-size: 0.96rem;

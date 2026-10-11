@@ -50,6 +50,7 @@ const siteData = {
     { label: "Publications", href: "#publications" },
     { label: "Awards", href: "#awards" },
     { label: "Internships", href: "#internships" },
+    { label: "Academic Service", href: "#academicServices" },
     {
       label: "WeChat",
       href: "./assets/images/contact/wechat.jpg",
@@ -181,6 +182,10 @@ const siteData = {
         "Received the National Scholarship during my graduate study at Xi'an Jiaotong University.",
     },
   ],
+  academicServices: [
+    { title: "Journal Reviewer", venues: ["TPAMI", "TIFS"] },
+    { title: "Conference Reviewer", venues: ["CVPR", "ICLR", "AAAI", "ACM MM"] },
+  ],
   internships: [
     {
       date: "2026.05 - Present",
@@ -220,6 +225,7 @@ const siteTranslations = {
         publications: "Publications",
         awards: "Awards",
         internships: "Internships",
+        academicServices: "Academic Service",
       },
       notes: {
         equalContribution: "* Equal contribution",
@@ -230,6 +236,7 @@ const siteTranslations = {
         publications: "No publications have been added yet.",
         awards: "No awards have been added yet.",
         internships: "No internships have been added yet.",
+        academicServices: "No academic service has been added yet.",
       },
       linkLabels: {
         Project: "Project",
@@ -259,6 +266,7 @@ const siteTranslations = {
       },
     ],
     internships: siteData.internships,
+    academicServices: siteData.academicServices,
   },
   zh: {
     htmlLang: "zh-CN",
@@ -289,6 +297,7 @@ const siteTranslations = {
         publications: "发表论文",
         awards: "荣誉奖励",
         internships: "实习经历",
+        academicServices: "学术服务",
       },
       notes: {
         equalContribution: "* 共同贡献",
@@ -299,6 +308,7 @@ const siteTranslations = {
         publications: "暂无论文条目。",
         awards: "暂无荣誉奖励。",
         internships: "暂无实习经历。",
+        academicServices: "暂无学术服务。",
       },
       linkLabels: {
         Project: "项目主页",
@@ -325,6 +335,7 @@ const siteTranslations = {
       { label: "发表论文" },
       { label: "荣誉奖励" },
       { label: "实习经历" },
+      { label: "学术服务" },
       { label: "微信" },
     ],
     news: [
@@ -373,6 +384,10 @@ const siteTranslations = {
         title: "国家奖学金",
         description: "在西安交通大学研究生学习期间获得国家奖学金。",
       },
+    ],
+    academicServices: [
+      { title: "期刊审稿人" },
+      { title: "会议审稿人" },
     ],
     internships: [
       {
