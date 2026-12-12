@@ -269,7 +269,9 @@ function renderProfile() {
   document.getElementById("heroEmail").textContent = messages.profile.email || "";
 
   const profilePhoto = document.getElementById("profilePhoto");
-  profilePhoto.src = siteData.profile.photo;
+  if (profilePhoto.getAttribute("src") !== siteData.profile.photo) {
+    profilePhoto.src = siteData.profile.photo;
+  }
   profilePhoto.alt = messages.ui.photoAlt;
 
   const description = document.getElementById("heroDescription");
@@ -343,6 +345,8 @@ function renderPublications() {
 
     const thumb = createElement("div", "publication-thumb");
     const image = createElement("img");
+    image.loading = "lazy";
+    image.decoding = "async";
     image.src = publication.image;
     image.alt = `${localizedPublication.title} ${ui.publicationImageAlt}`;
     thumb.appendChild(image);
@@ -398,6 +402,8 @@ function renderEntrySection(listId, items, sectionKey, emptyMessage) {
 
       const logoWrap = createElement("div", "entry-logo");
       const logo = createElement("img");
+      logo.loading = "lazy";
+      logo.decoding = "async";
       logo.src = item.logo;
       logo.alt = item.logoAlt || `${localizedItem.title} logo`;
       logoWrap.appendChild(logo);

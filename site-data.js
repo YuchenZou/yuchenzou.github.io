@@ -92,21 +92,21 @@ const siteData = {
       title: "PalmVerse: ID-Preserving Palmprint Diversification via Deformation Alignment and ID Noise Recomposition",
       authors: '<strong>Yuchen Zou</strong>, Chenglong Zhao, Jianlong Jin, Ruixin Zhang, Huikai Shao, Jingyun Zhang, Jun Wang, Rizen Guo, Dexing Zhong, Shouhong Ding',
       venue: "AAAI 2027 (CCF A)",
-      image: "./assets/images/publications/aaai27_palmverse.png",
+      image: "./assets/images/publications/aaai27_palmverse.jpg",
       links: [],
     },
     {
       title: "CityPaint: A Free Lunch from 2D Diffusion for City-Scale 3D Texturing",
       authors: '<a href="https://openreview.net/profile?id=~Yuchen_Zou2" target="_blank" rel="noreferrer"><strong>Yuchen Zou*</strong></a>, <a href="https://openreview.net/profile?id=~Lihuang_Fang2" target="_blank" rel="noreferrer">Lihuang Fang*</a>, <a href="https://openreview.net/profile?id=~Siyu_Zhu8" target="_blank" rel="noreferrer">Siyu Zhu</a>, <a href="https://openreview.net/profile?id=~Xiao_Hu13" target="_blank" rel="noreferrer">Xiao Hu†</a>',
       venue: "ACM MM 2026 (CCF A)",
-      image: "./assets/images/publications/acmmm26_citypaint.png",
+      image: "./assets/images/publications/acmmm26_citypaint.jpg",
       links: [],
     },
     {
       title: "EmoAgent-R1: Towards Multimodal Emotion Understanding with Reinforcement Learning-based Dynamic Agent Specialization",
       authors: "Lihuang Fang*, <strong>Yuchen Zou*</strong>, Kebing Jin, Jinghui Qin†",
       venue: "ACM MM 2026 (CCF A)",
-      image: "./assets/images/publications/acmmm26_emoagent_r1.png",
+      image: "./assets/images/publications/acmmm26_emoagent_r1.jpg",
       links: [
         { label: "Paper", href: "https://arxiv.org/pdf/2607.21013" },
       ],
@@ -115,7 +115,7 @@ const siteData = {
       title: "Uncertainty-Aware Hierarchical Re-Localization in OpenStreetMap via Semantic Alignment",
       authors: "<strong>Yuchen Zou</strong>, Xiao Hu, Lihuang Fang, Yuqing Tang†",
       venue: "ICRA 2026 Workshop on Robots Meet Prior Maps (Oral, Best Presentation Award)",
-      image: "./assets/images/publications/icra26_osm_relocalization.png",
+      image: "./assets/images/publications/icra26_osm_relocalization.jpg",
       links: [
         { label: "Paper", href: "https://arxiv.org/pdf/2603.01613" },
       ],

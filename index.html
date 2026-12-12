@@ -27,8 +27,10 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap"
       rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
     />
     <link rel="stylesheet" href="./styles.css" />
   </head>
@@ -50,11 +52,11 @@
       <main>
         <section class="hero" id="about">
           <div class="hero-photo-wrap">
-            <img id="profilePhoto" class="hero-photo" src="" alt="个人照片" />
+            <img id="profilePhoto" class="hero-photo" src="./assets/images/profile/photo.jpg" fetchpriority="high" alt="个人照片" />
           </div>
 
           <div class="hero-content">
-            <h1 class="hero-title" id="heroName">Your Name</h1>
+            <h1 class="hero-title" id="heroName">Yuchen Zou (邹雨辰)</h1>
             <p class="hero-email" id="heroEmail"></p>
             <div class="hero-description" id="heroDescription"></div>
             <div class="contact-list" id="contactButtons"></div>
