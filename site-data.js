@@ -90,7 +90,7 @@ const siteData = {
   publications: [
     {
       title: "PalmVerse: ID-Preserving Palmprint Diversification via Deformation Alignment and ID Noise Recomposition",
-      authors: '<a href="https://openreview.net/profile?id=~Yuchen_Zou2" target="_blank" rel="noreferrer"><strong>Yuchen Zou</strong></a>, <a href="https://openreview.net/profile?id=~Chenglong_Zhao4" target="_blank" rel="noreferrer">Chenglong Zhao</a>, <a href="https://openreview.net/profile?id=~Jianlong_Jin1" target="_blank" rel="noreferrer">Jianlong Jin</a>, <a href="https://openreview.net/profile?id=~Ruixin_Zhang1" target="_blank" rel="noreferrer">Ruixin Zhang</a>, <a href="https://openreview.net/profile?id=~Huikai_Shao2" target="_blank" rel="noreferrer">Huikai Shao</a>, <a href="https://openreview.net/profile?id=~Jingyun_Zhang1" target="_blank" rel="noreferrer">Jingyun Zhang</a>, <a href="https://openreview.net/profile?id=~Jun_Wang43" target="_blank" rel="noreferrer">Jun Wang</a>, <a href="https://openreview.net/profile?id=~Rizen_Guo1" target="_blank" rel="noreferrer">Rizen Guo</a>, <a href="https://openreview.net/profile?id=~Dexing_Zhong1" target="_blank" rel="noreferrer">Dexing Zhong</a>, <a href="https://openreview.net/profile?id=~Shouhong_Ding3" target="_blank" rel="noreferrer">Shouhong Ding</a>',
+      authors: '<strong>Yuchen Zou</strong>, Chenglong Zhao, Jianlong Jin, Ruixin Zhang, Huikai Shao, Jingyun Zhang, Jun Wang, Rizen Guo, Dexing Zhong, Shouhong Ding',
       venue: "AAAI 2027 (CCF A)",
       image: "./assets/images/publications/aaai27_palmverse.png",
       links: [],
