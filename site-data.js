@@ -59,7 +59,7 @@ const siteData = {
   ],
   news: [
     {
-      date: "Dec 1, 2026",
+      date: "Dec, 2026",
       text: "PalmVerse was accepted at <strong>AAAI 2027</strong>! 🎉",
     },
     {
@@ -351,7 +351,7 @@ const siteTranslations = {
     ],
     news: [
       {
-        date: "2026 年 12 月 1 日",
+        date: "2026 年 12 月",
         text: "PalmVerse 被 <strong>AAAI 2027</strong> 录用！🎉",
       },
       {
