@@ -59,6 +59,10 @@ const siteData = {
   ],
   news: [
     {
+      date: "Dec 1, 2026",
+      text: "PalmVerse was accepted at <strong>AAAI 2027</strong>! 🎉",
+    },
+    {
       date: "Jul, 2026",
       text: "Two papers are accepted by <strong>ACM MM 2026</strong>! 🎉",
     },
@@ -84,6 +88,13 @@ const siteData = {
     },
   ],
   publications: [
+    {
+      title: "PalmVerse: ID-Preserving Palmprint Diversification via Deformation Alignment and ID Noise Recomposition",
+      authors: '<a href="https://openreview.net/profile?id=~Yuchen_Zou2" target="_blank" rel="noreferrer"><strong>Yuchen Zou</strong></a>, <a href="https://openreview.net/profile?id=~Chenglong_Zhao4" target="_blank" rel="noreferrer">Chenglong Zhao</a>, <a href="https://openreview.net/profile?id=~Jianlong_Jin1" target="_blank" rel="noreferrer">Jianlong Jin</a>, <a href="https://openreview.net/profile?id=~Ruixin_Zhang1" target="_blank" rel="noreferrer">Ruixin Zhang</a>, <a href="https://openreview.net/profile?id=~Huikai_Shao2" target="_blank" rel="noreferrer">Huikai Shao</a>, <a href="https://openreview.net/profile?id=~Jingyun_Zhang1" target="_blank" rel="noreferrer">Jingyun Zhang</a>, <a href="https://openreview.net/profile?id=~Jun_Wang43" target="_blank" rel="noreferrer">Jun Wang</a>, <a href="https://openreview.net/profile?id=~Rizen_Guo1" target="_blank" rel="noreferrer">Rizen Guo</a>, <a href="https://openreview.net/profile?id=~Dexing_Zhong1" target="_blank" rel="noreferrer">Dexing Zhong</a>, <a href="https://openreview.net/profile?id=~Shouhong_Ding3" target="_blank" rel="noreferrer">Shouhong Ding</a>',
+      venue: "AAAI 2027 (CCF A)",
+      image: "./assets/images/publications/aaai27_palmverse.png",
+      links: [],
+    },
     {
       title: "CityPaint: A Free Lunch from 2D Diffusion for City-Scale 3D Texturing",
       authors: '<a href="https://openreview.net/profile?id=~Yuchen_Zou2" target="_blank" rel="noreferrer"><strong>Yuchen Zou*</strong></a>, <a href="https://openreview.net/profile?id=~Lihuang_Fang2" target="_blank" rel="noreferrer">Lihuang Fang*</a>, <a href="https://openreview.net/profile?id=~Siyu_Zhu8" target="_blank" rel="noreferrer">Siyu Zhu</a>, <a href="https://openreview.net/profile?id=~Xiao_Hu13" target="_blank" rel="noreferrer">Xiao Hu†</a>',
@@ -340,6 +351,10 @@ const siteTranslations = {
     ],
     news: [
       {
+        date: "2026 年 12 月 1 日",
+        text: "PalmVerse 被 <strong>AAAI 2027</strong> 录用！🎉",
+      },
+      {
         date: "2026 年 7 月",
         text: "两篇论文被 <strong>ACM MM 2026</strong> 录用！🎉",
       },
@@ -365,6 +380,7 @@ const siteTranslations = {
       },
     ],
     publications: [
+      { title: "PalmVerse：基于形变对齐与身份噪声重组的身份保持掌纹多样化生成" },
       { title: "CityPaint：借助二维扩散模型实现城市尺度三维纹理生成" },
       { title: "EmoAgent-R1：基于强化学习动态智能体专门化的多模态情感理解" },
       { title: "基于语义对齐的 OpenStreetMap 不确定性感知层次化重定位" },
