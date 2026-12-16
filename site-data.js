@@ -60,7 +60,7 @@ const siteData = {
   news: [
     {
       date: "Dec, 2026",
-      text: "PalmVerse was accepted at <strong>AAAI 2027</strong>! 🎉",
+      text: "Our Tencent project PalmVerse is accepted at <strong>AAAI 2027</strong>!",
     },
     {
       date: "Jul, 2026",
@@ -68,11 +68,11 @@ const siteData = {
     },
     {
       date: "May, 2026",
-      text: 'Our <a href="https://arxiv.org/pdf/2603.01613" target="_blank" rel="noreferrer">paper</a> received the <strong>Best Presentation Award</strong> at the <strong>ICRA 2026</strong> Workshop on Robots Meet Prior Maps! 🎉',
+      text: 'Our <a href="https://arxiv.org/pdf/2603.01613" target="_blank" rel="noreferrer">paper</a> receives the <strong>Best Presentation Award</strong> at the <strong>ICRA 2026</strong> Workshop on Robots Meet Prior Maps! 🎉',
     },
     {
       date: "Apr, 2026",
-      text: "FlowPalm was selected as a <strong>CVPR 2026 Highlight</strong>! 🎉",
+      text: "FlowPalm is selected as a <strong>CVPR 2026 Highlight</strong>! 🎉",
     },
     {
       date: "Feb, 2026",
@@ -354,7 +354,7 @@ const siteTranslations = {
     news: [
       {
         date: "2026 年 12 月",
-        text: "PalmVerse 被 <strong>AAAI 2027</strong> 录用！🎉",
+        text: "我们在腾讯完成的 PalmVerse 被 <strong>AAAI 2027</strong> 录用！",
       },
       {
         date: "2026 年 7 月",
