@@ -59,7 +59,7 @@ const siteData = {
   ],
   news: [
     {
-      date: "Dec 18, 2026",
+      date: "Dec, 2026",
       text: "ActiveBrain is accepted at <strong>ICLR 2027</strong>! 🎉",
     },
     {
@@ -95,7 +95,7 @@ const siteData = {
     {
       title: "ActiveBrain: Benchmarking and Learning Active Cognition in Embodied Agents",
       authors: "Lihuang Fang, <strong>Yuchen Zou</strong>, Xiao Hu, Jinghui Qin, Hong Zhang",
-      venue: "ICLR 2027",
+      venue: "ICLR 2027 (CCF A)",
       image: "./assets/images/publications/iclr27_activebrain.jpg",
       links: [],
     },
@@ -364,7 +364,7 @@ const siteTranslations = {
     ],
     news: [
       {
-        date: "2026 年 12 月 18 日",
+        date: "2026 年 12 月",
         text: "ActiveBrain 被 <strong>ICLR 2027</strong> 录用！🎉",
       },
       {
