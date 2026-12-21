@@ -59,6 +59,10 @@ const siteData = {
   ],
   news: [
     {
+      date: "Dec 18, 2026",
+      text: "ActiveBrain is accepted at <strong>ICLR 2027</strong>! 🎉",
+    },
+    {
       date: "Dec, 2026",
       text: "Our Tencent project PalmVerse is accepted at <strong>AAAI 2027</strong>!",
     },
@@ -88,6 +92,13 @@ const siteData = {
     },
   ],
   publications: [
+    {
+      title: "ActiveBrain: Benchmarking and Learning Active Cognition in Embodied Agents",
+      authors: "Lihuang Fang, <strong>Yuchen Zou</strong>, Xiao Hu, Jinghui Qin, Hong Zhang",
+      venue: "ICLR 2027",
+      image: "./assets/images/publications/iclr27_activebrain.jpg",
+      links: [],
+    },
     {
       title: "PalmVerse: ID-Preserving Palmprint Diversification via Deformation Alignment and ID Noise Recomposition",
       authors: '<strong>Yuchen Zou</strong>, Chenglong Zhao, Jianlong Jin, Ruixin Zhang, Huikai Shao, Jingyun Zhang, Jun Wang, Rizen Guo, Dexing Zhong, Shouhong Ding',
@@ -353,6 +364,10 @@ const siteTranslations = {
     ],
     news: [
       {
+        date: "2026 年 12 月 18 日",
+        text: "ActiveBrain 被 <strong>ICLR 2027</strong> 录用！🎉",
+      },
+      {
         date: "2026 年 12 月",
         text: "我们在腾讯完成的 PalmVerse 被 <strong>AAAI 2027</strong> 录用！",
       },
@@ -382,6 +397,7 @@ const siteTranslations = {
       },
     ],
     publications: [
+      { title: "ActiveBrain：具身智能体主动认知的基准评测与学习" },
       { title: "PalmVerse：基于形变对齐与身份噪声重组的身份保持掌纹多样化生成" },
       { title: "CityPaint：借助二维扩散模型实现城市尺度三维纹理生成" },
       { title: "EmoAgent-R1：基于强化学习动态智能体专门化的多模态情感理解" },
